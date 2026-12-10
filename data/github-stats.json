@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T21:23:42.338Z",
+  "generated_at": "2026-12-10T23:09:23.178Z",
   "username": "OllyCohen",
   "date_range": {
-    "start": "2025-12-09",
-    "end": "2026-12-09"
+    "start": "2025-12-10",
+    "end": "2026-12-10"
   },
   "repos_scanned": [
     "ollycohen/ollycohen.com",
@@ -23,10 +23,10 @@
     "apm-apps/apm-steam-web"
   ],
   "summary": {
-    "total_commits": 893,
-    "total_additions": 186274,
-    "total_deletions": 29418,
-    "active_days": 88,
+    "total_commits": 885,
+    "total_additions": 186145,
+    "total_deletions": 29375,
+    "active_days": 87,
     "longest_streak": 6
   },
   "daily": {
@@ -1586,23 +1586,6 @@
         }
       }
     },
-    "2025-12-09": {
-      "commits": 8,
-      "additions": 129,
-      "deletions": 43,
-      "by_repo": {
-        "apm-steam-mobile": {
-          "commits": 5,
-          "additions": 40,
-          "deletions": 22
-        },
-        "apm-steam-api": {
-          "commits": 3,
-          "additions": 89,
-          "deletions": 21
-        }
-      }
-    },
     "2026-05-10": {
       "commits": 11,
       "additions": 989,
@@ -1759,9 +1742,9 @@
       "deletions": 0
     },
     "apm-steam-mobile": {
-      "commits": 347,
-      "additions": 97052,
-      "deletions": 13554
+      "commits": 342,
+      "additions": 97012,
+      "deletions": 13532
     },
     "apm-steam-claude-config": {
       "commits": 113,
@@ -1769,9 +1752,9 @@
       "deletions": 1621
     },
     "apm-steam-api": {
-      "commits": 125,
-      "additions": 14762,
-      "deletions": 2646
+      "commits": 122,
+      "additions": 14673,
+      "deletions": 2625
     },
     "apm-steam-azure-functions": {
       "commits": 102,

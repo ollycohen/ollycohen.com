@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T14:23:11.581Z",
+  "generated_at": "2026-12-23T14:04:14.477Z",
   "username": "OllyCohen",
   "date_range": {
-    "start": "2025-12-22",
-    "end": "2026-12-22"
+    "start": "2025-12-23",
+    "end": "2026-12-23"
   },
   "repos_scanned": [
     "ollycohen/ollycohen.com",
@@ -23,10 +23,10 @@
     "apm-apps/apm-steam-web"
   ],
   "summary": {
-    "total_commits": 831,
-    "total_additions": 180418,
-    "total_deletions": 28034,
-    "active_days": 79,
+    "total_commits": 817,
+    "total_additions": 178639,
+    "total_deletions": 27667,
+    "active_days": 78,
     "longest_streak": 6
   },
   "daily": {
@@ -1433,33 +1433,6 @@
         }
       }
     },
-    "2025-12-22": {
-      "commits": 14,
-      "additions": 1779,
-      "deletions": 367,
-      "by_repo": {
-        "apm-steam-mobile": {
-          "commits": 4,
-          "additions": 387,
-          "deletions": 263
-        },
-        "apm-steam-api": {
-          "commits": 6,
-          "additions": 153,
-          "deletions": 21
-        },
-        "apm-steam-azure-functions": {
-          "commits": 3,
-          "additions": 868,
-          "deletions": 35
-        },
-        "apm-steam-web": {
-          "commits": 1,
-          "additions": 371,
-          "deletions": 48
-        }
-      }
-    },
     "2026-05-10": {
       "commits": 11,
       "additions": 989,
@@ -1616,9 +1589,9 @@
       "deletions": 0
     },
     "apm-steam-mobile": {
-      "commits": 304,
-      "additions": 94005,
-      "deletions": 12404
+      "commits": 300,
+      "additions": 93618,
+      "deletions": 12141
     },
     "apm-steam-claude-config": {
       "commits": 113,
@@ -1626,19 +1599,19 @@
       "deletions": 1621
     },
     "apm-steam-api": {
-      "commits": 117,
-      "additions": 14424,
-      "deletions": 2619
+      "commits": 111,
+      "additions": 14271,
+      "deletions": 2598
     },
     "apm-steam-azure-functions": {
-      "commits": 96,
-      "additions": 16166,
-      "deletions": 1669
+      "commits": 93,
+      "additions": 15298,
+      "deletions": 1634
     },
     "apm-steam-web": {
-      "commits": 102,
-      "additions": 22906,
-      "deletions": 4650
+      "commits": 101,
+      "additions": 22535,
+      "deletions": 4602
     }
   }
 }

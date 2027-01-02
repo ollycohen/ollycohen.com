@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T15:10:14.928Z",
+  "generated_at": "2027-01-02T13:55:06.587Z",
   "username": "OllyCohen",
   "date_range": {
-    "start": "2026-01-01",
-    "end": "2027-01-01"
+    "start": "2026-01-02",
+    "end": "2027-01-02"
   },
   "repos_scanned": [
     "ollycohen/ollycohen.com",
